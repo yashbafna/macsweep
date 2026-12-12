@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleExecutable</key><string>MacSweep</string>
+    <key>CFBundleIdentifier</key><string>com.yashbafna.MacSweep</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>MacSweep</string>
+    <key>CFBundleDisplayName</key><string>MacSweep</string>
+    <key>CFBundleIconFile</key><string>MacSweep</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1.0</string>
+    <key>CFBundleVersion</key><string>5</string>
+    <key>NSHumanReadableCopyright</key><string>© 2026 Yash Bafna</string>
+    <key>NSDesktopFolderUsageDescription</key><string>MacSweep reads file names and sizes on your Desktop to help you review storage. It never moves files without your selection and confirmation.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>MacSweep reads file names and sizes in Documents to help you review storage. It never moves files without your selection and confirmation.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>MacSweep reads file names and sizes in Downloads to help you review storage. It never moves files without your selection and confirmation.</string>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>
